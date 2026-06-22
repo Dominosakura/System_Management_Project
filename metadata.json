@@ -1,0 +1,6 @@
+{
+  "name": "Hệ thống Quản trị Dự án",
+  "description": "Hệ thống quản trị dự án hiện đại tích hợp dashboard điều hành, quản lý quy trình tiếp nhận, đóng dấu và chuyển tiếp tài liệu dự án.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
